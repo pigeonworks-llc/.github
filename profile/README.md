@@ -1,17 +1,34 @@
-# Pigeonworks LLC
+# Pigeonworks, LLC
 
-A one-person company in Nichinan, a mountain town in Tottori, Japan (pop. ~4,000), building at the intersection of life science and physical practice: poultry breeding, hunting, home agriculture — and the AI-native software operation that supports them.
+A small company in Japan. We run our own business on the AI-native software we build,
+and write about what we learn.
 
-**What we publish here**
+## Read
 
-- [`graphql-kit`](https://github.com/pigeonworks-llc/graphql-kit) — the entry and refusal types we use in front of our GraphQL APIs (HTTP gate, `Refused` union, audit-log plugin)
-- Companion code for our nonfiction books, e.g. [`freee-tax-audit-book`](https://github.com/pigeonworks-llc/freee-tax-audit-book)
-- [`homebrew-tap`](https://github.com/pigeonworks-llc/homebrew-tap) for our CLI tools
+Essays and notes → [pigeonworks.net](https://pigeonworks.net/en?utm_source=github&utm_medium=profile)
 
-**Read**: essays and notes on [pigeonworks.net](https://pigeonworks.net/en?utm_source=github&utm_medium=profile)
+## Books
 
-**Writing**: eight nonfiction books on Amazon KDP, including a Japanese-sources history published in English.
+Eight nonfiction titles on Amazon KDP — AI-assisted development, Claude Code, tax-audit
+readiness with freee, and Japanese history and commons.
+→ [Amazon author page](https://www.amazon.co.jp/-/e/B0GRZTZXJH)
 
-**Contact**: [pigeonworks.net](https://pigeonworks.net/ja/contact?utm_source=github&utm_medium=profile)
+Companion code:
+[`claude-code-design-principles-code`](https://github.com/pigeonworks-llc/claude-code-design-principles-code) ·
+[`multi-model-experiments`](https://github.com/pigeonworks-llc/multi-model-experiments) ·
+[`freee-tax-audit-book`](https://github.com/pigeonworks-llc/freee-tax-audit-book)
 
-> Software and AI are enablers here, not the product. We run our own company on the MCP servers we build — we are our own first customer.
+## Code
+
+- [`graphql-kit`](https://github.com/pigeonworks-llc/graphql-kit) — entry and refusal types for GraphQL APIs
+  (HTTP gate, `Refused` union, audit-log plugin)
+- [`go-http-rate-limiter`](https://github.com/pigeonworks-llc/go-http-rate-limiter) — HTTP rate limiter for Go, with GraphQL support
+- [`go-portalloc`](https://github.com/pigeonworks-llc/go-portalloc) — collision-free port allocation for parallel tests in Go
+- [`homebrew-tap`](https://github.com/pigeonworks-llc/homebrew-tap) — Homebrew tap for our CLI tools
+
+## Contact
+
+[pigeonworks.net/contact](https://pigeonworks.net/ja/contact?utm_source=github&utm_medium=profile) ·
+Founder: [@shunichi-ikebuchi](https://github.com/shunichi-ikebuchi)
+
+> We are our own first customer: the company runs on the tools we publish and the ones we keep private.
